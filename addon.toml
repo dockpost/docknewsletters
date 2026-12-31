@@ -1,0 +1,11 @@
+id          = "dockpost.newsletters"
+version     = "0.1.0"
+key         = "RWRtZuvlVrvlvGNoqGd7gfbGBwNwriiML3CuRaXeGEVFcNRLtU1bTzUP"
+provides    = ["newsletters.view"]
+requires    = ["mail.store ^1.11"]
+permissions = ["mail:read", "mail:write", "mail:send"]
+languages   = ["en", "de", "es", "fr", "hi", "it", "ja", "ko", "nl", "pl", "pt", "ru", "tr", "zh"]
+
+[contributes.rail]
+icon  = "newsletters.svg"
+title = "Newsletters"
