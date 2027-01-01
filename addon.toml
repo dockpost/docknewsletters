@@ -1,5 +1,5 @@
 id          = "dockpost.newsletters"
-version     = "0.1.0"
+version     = "0.1.1"
 key         = "RWRtZuvlVrvlvGNoqGd7gfbGBwNwriiML3CuRaXeGEVFcNRLtU1bTzUP"
 provides    = ["newsletters.view"]
 requires    = ["mail.store ^1.11"]
